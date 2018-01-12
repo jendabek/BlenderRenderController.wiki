@@ -5,12 +5,16 @@
 #### Dependencies
 - Blender, obviously.
 - [FFmpeg](https://ffmpeg.zeranoe.com/builds/), required for joining the parts together. You don't need to worry about it if you download the Full version which has FFmpeg already included.
-- .NET framework 4.5 or Mono 4.8 minimum
+- On Windows:
+   * .NET framework 4.5.2 or higher
+- On Linux:
+  * Mono 4.8 or higher
+  * gnome-themes-standard
 
 ##### Obs: Linux and Mac:
 If your compiling from source, define *UNIX* as a compilation symbol so the it'll work w/ Mono
 
-#### Steps
+### Using
 1. Create your Blender VSE project normally within Blender.
  
 2. Open BlenderRenderController, browse for the .blend file.
